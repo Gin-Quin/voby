@@ -1,0 +1,17 @@
+{
+	"name": "@gin-quin/oby",
+	"version": "15.2.0",
+	"description": "Fork of oby: a rich Observable/Signal implementation, strictly typed, with a fix for arrays mutated in place.",
+	"license": "MIT",
+	"repository": { "type": "git", "url": "git+https://github.com/Gin-Quin/voby.git", "directory": "oby" },
+	"keywords": ["observable", "signal", "reactive", "reactivity", "oby"],
+	"type": "module",
+	"sideEffects": false,
+	"exports": {
+		".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" }
+	},
+	"files": ["dist", "README.md", "license"],
+	"scripts": {
+		"build": "bun ../build.ts"
+	}
+}

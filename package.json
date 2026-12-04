@@ -1,0 +1,15 @@
+{
+	"name": "voby-fork",
+	"private": true,
+	"type": "module",
+	"workspaces": ["oby", "voby"],
+	"scripts": {
+		"check": "tsc -p oby && tsc -p voby",
+		"build": "bun --filter '*' build",
+		"test": "bun test"
+	},
+	"devDependencies": {
+		"@types/bun": "^1.3.0",
+		"typescript": "^7"
+	}
+}

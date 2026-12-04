@@ -1,0 +1,26 @@
+{
+	"name": "@gin-quin/voby",
+	"version": "0.59.0",
+	"description": "Fork of Voby: fine-grained reactive UI, strictly typed, with Svelte-like transitions and ARIA attributes written as in HTML.",
+	"license": "MIT",
+	"repository": { "type": "git", "url": "git+https://github.com/Gin-Quin/voby.git", "directory": "voby" },
+	"keywords": ["ui", "framework", "reactive", "observable", "signal", "fine-grained", "voby"],
+	"type": "module",
+	"sideEffects": false,
+	"exports": {
+		".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+		"./jsx-runtime": { "types": "./dist/jsx/runtime.d.ts", "default": "./dist/jsx/runtime.js" },
+		"./jsx-dev-runtime": { "types": "./dist/jsx/runtime.d.ts", "default": "./dist/jsx/runtime.js" }
+	},
+	"files": ["dist", "README.md", "license"],
+	"scripts": {
+		"build": "bun ../build.ts"
+	},
+	"dependencies": {
+		"@gin-quin/oby": "workspace:^",
+		"htm": "^3.1.1"
+	},
+	"devDependencies": {
+		"linkedom": "^0.18.15"
+	}
+}

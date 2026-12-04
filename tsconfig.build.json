@@ -1,0 +1,10 @@
+{
+	"compilerOptions": {
+		"types": [],
+		"lib": ["ESNext", "DOM"],
+		"noEmit": false,
+		"declaration": true,
+		"rootDir": "${configDir}/src",
+		"outDir": "${configDir}/dist"
+	}
+}

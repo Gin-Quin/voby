@@ -64,8 +64,8 @@ bun add @gin-quin/voby
 
 ```sh
 bun install
-bun run check # types
-bun test
+bun run check # builds, then checks the types
+bun run test # builds, then tests (Voby imports the dist of Oby)
 bun run build # dist of both packages
 ```
 
